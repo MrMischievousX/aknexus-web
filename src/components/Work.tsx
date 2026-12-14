@@ -107,7 +107,7 @@ function ProjectRow({ project, index, onOpen }: { project: Project; index: numbe
               onClick={() => onOpen(project.id)}
               className="group inline-flex items-center gap-2 border-b border-line pb-1 text-sm font-medium transition-colors hover:border-text"
             >
-              {project.real ? 'See what we built' : "See how we'd build it"}
+              {project.real ? 'See what we built' : "See how we’d build it"}
               <ArrowUpRight size={16} className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </button>
             {[
@@ -141,7 +141,7 @@ export function Work({ onOpen }: { onOpen: (id: string) => void }) {
       <div className="container-x grid gap-8 lg:grid-cols-2 lg:items-end">
         <SectionHeading lead="Selected work." title="Products we have built and run." />
         <Reveal className="max-w-lg text-lg text-soft lg:justify-self-end">
-          A few of the things we have designed, built and shipped. Tell us about yours and we'll send you a plan.
+          A few of the things we have designed, built and shipped. Tell us about yours, and we’ll send you a plan.
         </Reveal>
       </div>
       <div className="container-x mt-20 flex flex-col gap-28 sm:gap-36">

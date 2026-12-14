@@ -66,8 +66,8 @@ export function Services() {
       <div className="grid gap-8 lg:grid-cols-2 lg:items-end">
         <SectionHeading lead="What we do." title="Everything your product needs, under one roof." />
         <Reveal className="max-w-lg text-lg text-soft lg:justify-self-end">
-          One team for strategy, design, engineering and hosting, so nothing gets lost between agencies and you always know
-          who to call.
+          One team for strategy, design, engineering and hosting, so nothing gets lost between agencies, and you always
+          know who to call.
         </Reveal>
       </div>
       <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

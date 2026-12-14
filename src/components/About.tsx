@@ -9,7 +9,7 @@ export function About() {
         <div className="flex flex-col gap-10">
           <Reveal>
             <p className="text-lg leading-relaxed text-soft sm:text-xl">
-              We keep the team small on purpose, so you always talk to the people building your product. We'd rather ship one
+              We keep the team small on purpose, so you always talk to the people building your product. We’d rather ship one
               thing properly than five things halfway, and we write everything down so your team can run it after we hand over.
             </p>
           </Reveal>

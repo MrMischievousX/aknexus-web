@@ -106,7 +106,7 @@ export const projects: Project[] = [
     sector: 'Hospitality, Saudi Arabia',
     summary:
       'One account across several restaurant brands: delivery and dine-in ordering, points and tiers, catering bookings and gift cards, shared by the website and the iOS and Android apps.',
-    need: 'Several restaurant brands had to sit behind one programme, so that ordering, points and tiers work the same whether a guest eats in, orders delivery or books catering.',
+    need: 'Several restaurant brands had to sit behind one programme, so that ordering, points and tiers would work the same whether a guest eats in, orders delivery or books catering.',
     build: [
       'Delivery and dine-in ordering across every brand in the group',
       'A points and tiers programme that carries across all of them',
@@ -155,7 +155,7 @@ export const projects: Project[] = [
     sector: 'Venture and fintech',
     summary:
       'A platform for finding and backing early-stage Indian startups, with investor sign-up on the web and companion apps shipped to the App Store and Google Play.',
-    need: 'Investors needed one place to find early-stage startups and register to back them, reachable from the web and from a phone.',
+    need: 'Investors needed one place, reachable from the web and from a phone, to find early-stage startups and register to back them.',
     build: [
       'A web platform for browsing startups and registering as an investor',
       'Companion iOS and Android apps, taken through both store reviews',
@@ -197,7 +197,7 @@ export const faqs = [
     a: 'You work directly with the people building your product. You own the code and accounts from day one, see working software every week, and get a fixed quote before we start.',
   },
   {
-    q: 'What is it like to work with us?',
+    q: 'What is it like to work with you?',
     a: 'We agree the scope and plan up front, then work in one- or two-week cycles. Each week you get a demo, a short written update and one shared channel for questions.',
   },
   {
@@ -213,7 +213,7 @@ export const faqs = [
     a: 'AI tools write code quickly, but someone still has to decide what to build, keep it secure and run it in production. We use AI where it helps and take responsibility for the result.',
   },
   {
-    q: "What if I don't like the result?",
+    q: "What if I don’t like the result?",
     a: 'You see working software every week, so problems surface early and get fixed. Defined projects are paid in milestones, and you approve each one before the next starts.',
   },
   {

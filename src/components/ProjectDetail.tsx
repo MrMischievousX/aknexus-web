@@ -111,7 +111,7 @@ export function ProjectDetail({ project, onClose, onDiscuss, onNext }: Props) {
                   <p className="mt-3 text-xl leading-relaxed">{project.need}</p>
                 </div>
                 <div>
-                  <h3 className="text-sm font-medium text-muted">{project.real ? 'What we built' : "What we'd build"}</h3>
+                  <h3 className="text-sm font-medium text-muted">{project.real ? 'What we built' : "What we’d build"}</h3>
                   <ul className="mt-3 flex flex-col gap-3">
                     {project.build.map((item) => (
                       <li key={item} className="flex gap-3 text-lg text-soft">
@@ -124,7 +124,7 @@ export function ProjectDetail({ project, onClose, onDiscuss, onNext }: Props) {
               </div>
 
               <div className="mt-12 border-t border-line pt-10">
-                <h3 className="text-sm font-medium text-muted">{project.real ? 'How we ran it' : "How we'd run it"}</h3>
+                <h3 className="text-sm font-medium text-muted">{project.real ? 'How we ran it' : "How we’d run it"}</h3>
                 <ol className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                   {steps.map((step, i) => (
                     <li key={step.title} className="rounded-2xl bg-raise p-5">

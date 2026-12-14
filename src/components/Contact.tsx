@@ -24,7 +24,7 @@ function validate(f: Fields): Errors {
   const errors: Errors = {}
   if (!f.name.trim()) errors.name = 'Enter your name.'
   if (!EMAIL_PATTERN.test(f.email.trim())) errors.email = 'Enter an email address we can reply to.'
-  if (f.message.trim().length < 10) errors.message = 'Tell us a little about the project, at least a sentence.'
+  if (f.message.trim().length < 10) errors.message = 'Tell us a little about the project — at least a sentence.'
   return errors
 }
 
@@ -289,7 +289,7 @@ function ContactForm({ brief }: { brief: Brief | null }) {
 
           {status === 'error' && (
             <p role="alert" className="mt-6 text-accent">
-              That didn't send. Try again, or email us at {EMAIL}.
+              That didn’t send. Try again, or email us at {EMAIL}.
             </p>
           )}
 
@@ -316,11 +316,11 @@ export function Contact({ brief }: { brief: Brief | null }) {
           <h2 className="font-display text-[clamp(2.6rem,6vw,5rem)] font-semibold leading-[0.98] tracking-[-0.04em]">
             <Words text="Have a project in mind?" inView className="text-muted" />
             <br />
-            <Words text="Let's build it." inView delay={0.1} />
+            <Words text="Let’s build it." inView delay={0.1} />
           </h2>
           <Reveal>
             <p className="max-w-md text-lg text-soft">
-              Tell us what you want to build, who it's for and when you need it. We'll reply with questions or a time to talk.
+              Tell us what you want to build, who it’s for and when you need it. We’ll reply with questions or a time to talk.
             </p>
           </Reveal>
           <Reveal delay={0.1}>
